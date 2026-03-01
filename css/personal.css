@@ -78,3 +78,17 @@ main article p {
     font-weight: bold;
     color: var(--color-fondo-oscuro);
 }
+main article ul li{
+    color: var(--color-primario-oscuro);
+    font-weight: bold;
+    display: flex;
+}
+
+footer {
+    background-color: var(--color-primario-oscuro);
+    color: var(--color-fondo-claro);
+    padding: 2rem;
+    text-align: center;
+    margin-top: 1rem;
+    font-weight: bold;
+}
